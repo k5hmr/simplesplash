@@ -2,6 +2,8 @@
 
 **SimpleSplash** is a multithreaded, SDL2-based splash screen and media viewer that displays images, GIFs, or videos.
 
+![example](https://github.com/user-attachments/assets/b9b6953a-2dbd-4ebe-8516-645eb74d84bd)
+
 ## Features
 
 - Displays images, GIFs, and videos (MP4, WebM, MKV, AVI, MOV)
